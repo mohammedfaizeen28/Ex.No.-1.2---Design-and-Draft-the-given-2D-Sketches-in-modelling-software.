@@ -21,7 +21,10 @@
  5.	Use inspect feature to measure the dimensions of sketch.
  
  6.	After finishing the sketch use finish sketch option to finalize the sketch.
- 
+
+ <img width="891" height="711" alt="image" src="https://github.com/user-attachments/assets/62f6151b-ee20-4d8a-a3c3-911f82759ed3" />
+
+
  7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
 
  8.	Then create the drawing in projected view and export the result
@@ -33,9 +36,9 @@
 
  ## OUTPUT
 
- <img width="887" height="692" alt="1 2 op" src="https://github.com/user-attachments/assets/78dc1b9c-ea5a-4e1a-817c-77a60a94c0d8" />
+<img width="630" height="760" alt="image" src="https://github.com/user-attachments/assets/c2c74473-37a6-404a-b7c1-95d07a69a787" />
 
- <img width="1135" height="772" alt="1 2 drawing" src="https://github.com/user-attachments/assets/2754f190-74f6-404d-8283-626e36be52a6" />
+<img width="1188" height="835" alt="image" src="https://github.com/user-attachments/assets/793a5a75-b7b7-4263-b80b-9e3ecb421963" />
 
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
